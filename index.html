@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Abhishek Kumar - Agri Business Management Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Font and Icons -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #22305a;
+      --secondary: #d7e2f3;
+      --accent: #ffc800;
+      --gray: #FAFAFA;
+      --text: #222;
+      --radius: 0.65rem;
+      --heading-size: 1.22rem;
+      --section-spacing: 2.2rem;
+      --item-spacing: 1rem;
+    }
+    body {
+      font-family: 'Montserrat', Arial, sans-serif;
+      background: var(--gray);
+      margin: 0;
+      color: var(--text);
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      text-align: center;
+      padding: 2rem 0 1.1rem 0;
+    }
+    .profile-pic {
+      width: 110px;
+      height: 110px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 0.5rem;
+      background: #fff;
+      box-shadow: 0 2px 16px #22305a33;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 0.5rem 0 0.2rem 0;
+      letter-spacing: 1px;
+    }
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 400;
+      margin: 0;
+    }
+    .intro {
+      max-width: 700px;
+      margin: 0.9rem auto 0 auto;
+      font-size: 1.07rem;
+      background: var(--secondary);
+      border-radius: var(--radius);
+      padding: .8rem 1.3rem;
+      color: var(--primary);
+    }
+    .social-icons {
+      margin: 0.8rem 0;
+    }
+    .social-icons a {
+      color: var(--primary);
+      margin: 0 10px;
+      font-size: 1.46rem;
+      transition: color 0.16s;
+      vertical-align: middle;
+      border-radius: 50%;
+      padding: 0.25em;
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 2px 8px #22305a22;
+      text-decoration: none;
+    }
+    .social-icons a:hover {
+      background: #fff;
+      color: var(--accent);
+    }
+    .container {
+      max-width: 850px;
+      margin: 2.2rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      margin-bottom: var(--section-spacing);
+    }
+    section h2 {
+      color: var(--primary);
+      font-size: var(--heading-size);
+      font-weight: 700;
+      border-left: 4px solid var(--accent);
+      padding-left: .5rem;
+      background: none;
+      margin: 0 0 0.7rem 0;
+      letter-spacing: 0.2px;
+      display: block;
+    }
+    .section-content {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: 0 1px 8px #22305a11;
+      padding: 1rem 1.7rem;
+      font-size: 1.05rem;
+      margin-bottom: 0.5rem;
+    }
+    .list-block {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding: 0;
+      list-style: none;
+      margin: 0.7rem 0 0 0;
+    }
+    .list-block li {
+      background: var(--secondary);
+      border-radius: 1.1rem;
+      padding: .44rem 1.14rem;
+      font-weight: 500;
+      color: var(--primary);
+      box-shadow: 0 1px 4px #22305a16;
+    }
+    .list-block li:hover {
+      background: var(--accent);
+      color: var(--text);
+    }
+    .education-card {
+      background: var(--secondary);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: .7rem 1.15rem;
+      margin-bottom: .48rem;
+      font-size: 1.02rem;
+    }
+    .education-card h3 {
+      color: var(--primary);
+      margin-bottom: .22rem;
+      font-weight: 600;
+      font-size: 1.07rem;
+    }
+    .project-block {
+      margin-top: .63rem;
+      background: #fff;
+      border-radius: .7rem;
+      padding: .72rem 1.1rem;
+      box-shadow: 0 1px 7px #22305a12;
+      margin-bottom: .5rem;
+    }
+    .contact-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 1.05rem;
+    }
+    .contact-list li {
+      margin-bottom: .61rem;
+    }
+    .contact-list .fa {
+      margin-right: .8rem;
+      color: var(--primary);
+    }
+    .contact-list a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .contact-list a:hover {
+      color: var(--primary);
+    }
+    .certi {
+      display: block;
+      width: 100%;
+      max-width: 330px;
+      height: auto;
+      margin: 0.6rem auto 0;
+      border-radius: 0.6rem;
+      box-shadow: 0 6px 10px #22305a10;
+      border: 2px solid var(--secondary);
+      background: #fff;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 .2rem;}
+      .profile-pic { width: 73px; height: 73px;}
+      header { padding: 1.2rem 0 0.5rem 0;}
+      .section-content { padding: 0.72rem 0.7rem;}
+    }
+    footer {
+      padding: 1.05rem 0;
+      background: var(--primary);
+      color: var(--accent);
+      text-align: center;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="profile-pic.png" alt="Profile Picture" class="profile-pic">
+    <h1>Abhishek Kumar</h1>
+    <h2>Agri Business Management | MBA Student, LPU</h2>
+    <div class="intro">
+      Accomplished and driven professional with a strong foundation in agriculture and hands-on experience in agronomy, drip-irrigation systems, and farmer outreach.
+      I have successfully completed a Post Graduate Certification in Banking, Financial Services, and Insurance, which strengthened my skills in banking operations, KYC, compliance, and financial product knowledge. Currently, I am pursuing an MBA in Agribusiness Management to deepen my expertise in agri-value chains, agribusiness strategy, and financial analysis. I am committed to building a career at the intersection of agriculture and finance, where I can apply technical knowledge, managerial skills, and a problem-solving mindset to drive impactful and sustainable solutions.
+    </div>
+    <div class="social-icons">
+      <a href="https://www.linkedin.com/in/abhishekavnill/" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </header>
+  <div class="container">
+    <section class="section">
+      <h2>Skills & Interests</h2>
+      <div class="section-content">
+        <b>Technical Skills:</b>
+        <ul class="list-block">
+          <li>Microsoft Office</li>
+          <li>Autocad</li>
+        </ul>
+        <div class="soft-skills">
+          <b>Soft Skills:</b>
+          <ul class="list-block">
+            <li>Analytical Thinking</li>
+            <li>Attention to details</li>
+            <li>Team Collaboration</li>
+            <li>Adaptability</li>
+            <li>Time Management</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+      </div>
+      <div class="section-content">
+        <h3>Interests</h3>
+        <ul>
+          <li>Agri Business and Rural Development</li>
+          <li>Indoor Farming</li>
+          <li>Agricultural Finance and Banking</li>
+        </ul>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Education</h2>
+      <div class="section-content education-card">
+        <h3>Master of Business Administration (MBA)</h3>
+        Lovely Professional University<br>
+        2025 – 2027
+      </div>
+      <div class="section-content education-card">
+        <h3>Bachelor of Science in Agriculture</h3>
+        AISECT University, Hazaribagh
+        <br>2018-2022
+      </div>
+    </section>
+    <section class="section">
+      <h2>Certifications</h2>
+      <div class="section-content education-card">
+        <b>Post Graduate Cerifications in Banking, Financial Services and Insurance</b><br>
+        "Gained Practical of core banking operations, financial products, customer service, risk management, and insurance
+        fundamentals along with hands on skills KYC compliance and loan processing."
+        <img class="certi" src="./certificate1.jpeg" alt="post graduate certificate" loading="lazy">
+      </div>
+      <div class="education-card education-card">
+        <b>Agri Clinic and Agri Business Training Program</b><br>
+        "Succesfully completed a 45-days residential program that emphasized agricultural startups, provided support
+        for farmers through extension services, and fostered enterpreneurial development with the agriculture sector." 
+        <img class="certi" src="./certificate2.jpeg" alt="agri clinic certificate" loading="lazy">
+        <div class="education-card education-card">
+        <b>Skilled Development Training Programme On Agricultures Machinery Repair and Maintenance Service Provider</b><br>
+        "Gained extensive understanding of agricultural farm equipment including their functions alongside practical 
+        experience in repair and maintenance services this experience contributed to the development of technical skills
+        necessary for efficient machinery management in the agricultural sector." 
+        <img class="certi" src="./certificate3.jpg" alt="skilled development certificate" loading="lazy">
+      </div>
+    </section>
+    <section class="section">
+      <h2>Projects</h2>
+      <div class="section-content">
+        <div class="project-block">
+          <h2>Syndicate Bank Privacy Case 2014</h2>
+          <p>Collaborated and effectively examined and assessed Syndicate Bank Bribery case objectives. We employ the Ethics
+            method in this case study, which enhances our Strong ethical values and Ethical decision making.</p>
+          <h2>Punjab National Bank Scam</h2>
+          <p>Adequately investigated and evaluated the Punjab National Bank fraud.
+            This case study assists in enhancing of our time management and methods for problem solving.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <h2>Work Experience</h2>
+      <div class="section-content">
+        <div class="project-block">
+          <h2>Vedanta Polymers Pvt. Ltd.</h2>
+          <p>Implemented KYC verification for farmers, streamlining the process of verifying their eligibility and authenticity for government or company sponsored schemes. Conducted outreach and training sessions to ensure smooth adoption and accurate documentation, which resulted in more efficient disbursement of resources to legitimate beneficiaries and increased scheme participation. Increased crop yield by 25% by implementing tailored soil health management practices and optimizing irrigation systems, which involved conducting detailed soil analyses and advising farmers on crop rotation and fertilization, resulting in a significant boost in farm profitability.
+          </p>
+          <h2>Indian Farmers Fertiliser Cooperative Limited</h2>
+          <p>Worked with IFFCO for 3 months, conducting field demonstrations on Nano Urea and Nano DAP, educating farmers on usage and benefits, and collecting feedback through regular reporting.</p>
+        </div>
+      </div>
+      <div class="section-content">
+        <h2>Future Goals</h2>
+        <div class="project-block">
+          <ul>
+            <li>Strengthen my exposure to agri value chains, agri-finance, and supply chain management</li>
+            <li>Gain practical experience through internships in banking, agribusiness, or financial services.</li>
+            <li>Build strong analytical, managerial, and technical skills to prepare for leadership roles.</li>
+            <li>Contribute to modernizing India's agri-ecosystem through innovation, technology adoption, and efficient resource management</li>
+          </ul>
+        </div>
+        I am eager to apply these skills in a professional setting, contribute to meaningful projects, and grow within a
+        dynamic team.
+      </div>
+    </section>
+    <section class="section">
+      <h2>Contact</h2>
+      <div class="section-content">
+        <ul class="contact-list">
+          <li><i class="fas fa-envelope"></i> <a href="mailto:abhishekavnill@gmail.com">abhishekavnill@gmail.com</a></li>
+          <li><i class="fas fa-phone"></i> <a href="tel:+919102052902">+91 9102 052902</a></li>
+          <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/abhishekavnill/" target="_blank"
+              rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+  <footer>
+    &copy; Abhishek Kumar 2025
+  </footer>
+</body>
+</html>
